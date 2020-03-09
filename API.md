@@ -127,7 +127,7 @@
    </tr>
 <tr>
     <td>PUT</td>
-    <td>/alerts/"<ref_id>"</td>
+    <td>/alerts/$(<ref_id>)</td>
     <td>"ref_id": string</td>
     <td>Given a reference id, create a new alert for that id and store it in the database. Return the alert.</td>
    </tr>
