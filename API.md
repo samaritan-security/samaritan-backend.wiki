@@ -120,10 +120,17 @@
     <td>Given a reference id, search the unauthorized database for the reference id. Return true if found, else false</td>
    </tr>
 <tr>
-    <td>GET<td>
+    <td>GET</td>
     <td>/alerts/<s_time>/<f_time></td>
     <td>s_time: string, f_time: string</td>
     <td>Given a start and finish time, return alerts created within the time interval</td>
    </tr>
+<tr>
+    <td>PUT</td>
+    <td>/alerts/<ref_id></td>
+    <td>"ref_id": string</td>
+    <td>Given a reference id, create a new alert for that id and store it in the database. Return the alert.</td>
+   </tr>
+
 </table>
 
